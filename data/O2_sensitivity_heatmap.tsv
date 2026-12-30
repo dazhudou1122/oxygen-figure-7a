@@ -1,0 +1,10 @@
+species	n_genomes	O2_metadata	Ferredoxin	PFOR	PFL	No_PDH	Oxe	O2_sensitive_hydrogenase	CarB_C180_Cys	features_evaluable	O2_sensitive_score	O2_sensitive_score_fraction	O2_sensitive_score_percent
+B. cellulosilyticus	4	Unknown	1.0	1.0	1.0	1.0	1.0	1.0	1.0	7	7.0	1.0	100.0
+B. eggerthii	1	Unknown	1.0	1.0	1.0	1.0	1.0	0.0	1.0	7	6.0	0.8571428571428571	85.71428571428571
+B. fragilis	5	0.001	1.0	1.0	1.0	1.0	0.8	1.0	1.0	7	6.8	0.9714285714285714	97.14285714285714
+B. melaninogenicus	5	0.025	1.0	1.0	1.0	1.0	1.0	0.0	0.0	7	5.0	0.7142857142857143	71.42857142857143
+B. ovatus	5	Unknown	1.0	1.0	0.6	1.0	1.0	1.0	1.0	7	6.6	0.9428571428571428	94.28571428571428
+B. thetaiotaomicron	1	Experimental_reference	1.0	1.0	1.0	1.0	1.0	1.0	1.0	7	7.0	1.0	100.0
+B. vulgatus	5	Unknown	1.0	1.0	1.0	1.0	1.0	0.8	1.0	7	6.8	0.9714285714285714	97.14285714285714
+E. coli	5	Air	0.0	1.0	1.0	0.0	0.0	0.0	0.0	7	2.0	0.2857142857142857	28.57142857142857
+C. jejuni	5	5%-10%	0.0	1.0	0.8	1.0	0.0	0.0		6	2.8	0.4666666666666666	46.666666666666664
